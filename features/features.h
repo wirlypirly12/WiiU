@@ -1,0 +1,27 @@
+#pragma once
+
+#define STRINGIFY(x) #x
+#define TOSTRING(x) STRINGIFY(x)
+#define INCLUDE_FEATURE(x) TOSTRING(x/x.h)
+
+#include INCLUDE_FEATURE(mags)
+#include INCLUDE_FEATURE(kicker_aimbot)
+#include INCLUDE_FEATURE(block_reach)
+#include INCLUDE_FEATURE(auto_rush)
+#include INCLUDE_FEATURE(no_oob)
+#include INCLUDE_FEATURE(ball_path)
+#include INCLUDE_FEATURE(jump_point)
+#include INCLUDE_FEATURE(no_move_restrictions)
+#include INCLUDE_FEATURE(remove_zoom_limit)
+#include INCLUDE_FEATURE(quick_teleport)
+#include INCLUDE_FEATURE(auto_swat)
+#include INCLUDE_FEATURE(auto_catch)
+#include INCLUDE_FEATURE(angle_enhancer)
+#include INCLUDE_FEATURE(quartaback_aimbot)
+#include INCLUDE_FEATURE(auto_capt)
+#include INCLUDE_FEATURE(jp)
+#include INCLUDE_FEATURE(mag_enhancer)
+#include INCLUDE_FEATURE(carrier_visualizer)
+#include INCLUDE_FEATURE(big_head)
+#include INCLUDE_FEATURE(auto_boost)
+#include INCLUDE_FEATURE(pullvector)
